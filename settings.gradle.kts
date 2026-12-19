@@ -22,3 +22,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "WebCompiler"
 include(":app")
+
