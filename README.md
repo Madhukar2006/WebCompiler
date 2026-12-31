@@ -139,3 +139,15 @@ Basic HTML, CSS, and JavaScript experimentation can be performed locally without
               ┌─────────────────┐
               │   Live Preview  │
               └─────────────────┘
+
+## Build from source
+
+1. Open the project root in Android Studio and let Gradle sync finish.
+2. Connect an Android device with USB debugging enabled, or start an emulator.
+3. Run the `app` configuration, or build a debug APK from the terminal:
+
+```bash
+./gradlew assembleDebug
+```
+
+On Windows use `gradlew.bat assembleDebug`. The debug APK is generated under `app/build/outputs/apk/debug/`.
